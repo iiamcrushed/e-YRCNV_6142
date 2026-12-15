@@ -111,9 +111,7 @@ The **e-Yantra Robotics Competition (eYRC)** is a national robotics competition 
 
 ---
 
-## License
 
-_Add a license (e.g. MIT) or remove this section._
 
 ---
 
