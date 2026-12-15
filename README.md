@@ -33,13 +33,13 @@ e-YRCNV_6142/
 
 | Task | Folder | Summary |
 |------|--------|---------|
-| 1A | `task1a/` | _Add a one-line summary_ |
+| 1A | `task1a/` | Basic Software setup  |
 | 1B | `task1b/` | Stanley path-tracking controller with Ackermann steering |
 | 1C | `task1c/` | Classical computer-vision lane detector |
 | 2A | `task2a/` | Camera-only lap, reusing our Task 1 code |
-| 2B | `task2b/` | _Add a one-line summary_ |
-| 2C | `task2c/` | _Add a one-line summary_ |
-| 3 | `task3/` | _Add a one-line summary_ |
+| 2B | `task2b/` |  
+| 2C | `task2c/` | 
+| 3 | `task3/` |
 
 ---
 
