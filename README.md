@@ -82,7 +82,7 @@ The vehicle completes a lap using only the camera, driven by our Task 1 lane det
 - Python 3.x
 - OpenCV
 - NumPy
-- _Add the simulator or platform required by the competition (e.g. CoppeliaSim, ROS 2) and its version_
+
 
 ### Installation
 
